@@ -1,0 +1,6 @@
+{
+  "name": "عيادة ابتسامة لطب الأسنان",
+  "description": "عيادة ابتسامة — رعاية أسنان متكاملة بتجربة حجز ذكية ومريحة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
